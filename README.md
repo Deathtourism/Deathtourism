@@ -16,3 +16,11 @@
 - Meu perfil do Tryhackme: https://tryhackme.com/p/Decaying
 
 ---
+
+## Tecnologias e Conhecimentos
+
+- Linguagens de programação: C++
+
+- Pentesting
+
+- Sistemas operacionais: Windows e Linux
