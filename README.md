@@ -13,4 +13,6 @@
 
 - **Busco sempre aprender mais.**
 
+- Meu perfil do Tryhackme: https://tryhackme.com/p/Decaying
+
 ---
