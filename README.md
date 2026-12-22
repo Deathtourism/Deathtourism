@@ -23,4 +23,4 @@
 
 - Pentesting
 
-- Sistemas operacionais: Windows e Linux
+- Sistemas operacionais: Windows e Linux (Windows 11, arch, artix, void, exherbo)
