@@ -7,8 +7,10 @@
 
 Estudante de hacking, programação e cybersecurity
 
-Participo de desafios CTF (Capture The Flag)
+Participo de desafios *CTF* (Capture The Flag)
 
 Sempre escrevo writeups e walkthroughs dos CTF que faço, documentando tudo
 
-Busco sempre aprender mais.
+**Busco sempre aprender mais.**
+
+---
