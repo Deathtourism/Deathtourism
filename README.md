@@ -11,6 +11,6 @@
 
 - Sempre escrevo writeups e walkthroughs dos CTF que faço, documentando tudo
 
-**Busco sempre aprender mais.**
+- **Busco sempre aprender mais.**
 
 ---
