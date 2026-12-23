@@ -15,6 +15,8 @@
 
 - Meu perfil do Tryhackme: https://tryhackme.com/p/Decaying
 
+- Meu Discord: deathtourism
+
 ---
 
 ## Tecnologias e Conhecimentos
