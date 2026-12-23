@@ -23,7 +23,7 @@
 
 - Pentesting
 
-- Sistemas operacionais: Windows e Linux (Windows 11, arch, artix, void, exherbo)
+- Sistemas operacionais: Windows e Linux (Windows 11, arch, artix, void, exherbo, manjaro, PopOs)
 
 <p align="center">
   <img src="https://cdn-images.tryhackme.com/public-profile/Decaying/badge-dark-c26e23b0976a.png" alt="Decaying's TryHackMe badge." width="400">
